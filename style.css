@@ -1,0 +1,117 @@
+/* Make body a flex container with column layout */
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    background: none;
+    position: relative;
+
+}
+
+/* Background image fixed */
+body::before {
+    content: "";
+    position: fixed;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background-image: url(Gemini_Generated_Image_yvlyfdyvlyfdyvly.png);
+    background-size: cover;
+    background-position: center;
+    opacity: 0.3;
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* Header titles */
+.titles {
+    background-color: rgb(38,58,131);
+    color: azure;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2rem;
+    padding: 0 1rem;
+    font-family: 'Gill Sans', Calibri, sans-serif;
+}
+
+/* Links inside titles */
+.titles .text {
+    color: azure;
+    text-decoration: none;
+    font-size: medium;
+    outline: none;
+    transition: font-size 0.3s ease;
+}
+
+.titles .text:hover,
+.titles .text:focus {
+    font-size: 25px;
+}
+
+/* Main content grows to fill available space */
+.show, main.box {
+    flex-grow: 1;
+    /* Keep your original styles for these */
+}
+
+/* Other text */
+.text {
+    color: azure;
+    font-size: larger;
+    margin: 20px;
+    text-decoration: none;
+    transition: font-size 0.3s ease;
+}
+
+.text:hover,
+.text:focus {
+    font-size: 25px;
+}
+
+/* Your original box styles */
+.box {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: center;
+    font-weight: bold;
+    font-size: x-large;
+}
+
+/* Circular image */
+.image {
+    height: 50vh;
+    width: 50vh;
+    border-radius: 50%;
+    object-fit: fill;
+}
+
+/* Text box max width */
+.text-box {
+    max-width: 700px;
+}
+
+/* Show container */
+.show {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    padding: 30px;
+    text-shadow: 1px 1px rgb(255, 255, 255);
+}
+
+/* Large text style */
+.stay {
+    font-size: 200px;
+    display: flex;
+    width: auto;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-shadow: 2px 2px rgb(38,58,131);
+    padding: 14.7127vh;
+    flex: 1;
+}
